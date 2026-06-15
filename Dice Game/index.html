@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Dice Roller</title>
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+	<a href="../index.html" class="home-nav-btn">←</a>
+	<main id="card">
+		<h1>Dice Roller</h1>
+		<form id="controls" onsubmit="return false;">
+			<label for="count"># of dice:</label>
+			<input id="count" type="number" min="1" max="6" value="2" />
+
+			<button id="roll" type="button">Roll Dice</button>
+		</form>
+
+		<section id="display">
+			<p id="values">dice: —</p>
+			<p id="total">Total: — </p>
+			<div id="diceRow" class="dice-row"></div>
+		</section>
+	</main>
+
+	<script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time tool kit</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a href="../index.html" class="home-nav-btn">←</a>
+    <header id="main-heading">
+    <h1>TIME HUB ⏱️</h1>
+    </header>
+    <main id="grid">
+        <section id="clock">
+            <h2 class="heading" id="clock-h">Digital clock</h2>
+            <p id="clock-time">--:--:--</p>
+            <div id="day-date-box">
+                <p id="clock-day">---------</p>
+                <p id="clock-date">--/--/--</p>
+            </div>
+        </section>
+        <section id="timer">
+            <h2 class="heading">Timer</h2>
+            <div id="timer-input-field">
+                <p id="timer-text">Enter the time</p>
+                <input type="text" class="timer-input" id="timer-m" placeholder="min">
+                <input type="text" class="timer-input" id="timer-s" placeholder="sec">
+                <input type="text" class="timer-input" id="timer-ms" placeholder="ms">
+            </div>
+            <p id="timer-time">00:00:00</p>
+            <div id="timer-buttons">
+                <button id="timer-start" onclick="startTimer()">Start</button>
+                <button id="timer-pause" onclick="pauseTimer()">Pause</button>
+                <button id="timer-reset" onclick="resetTimer()">Reset</button>
+            </div>
+        </section>
+        <section id="stopwatch">
+            <h2 class="heading">Stopwatch</h2>
+            <p id="stopwatch-time">00:00:00</p>
+            <div id="sw-buttons">
+                <button id="stopwatch-start" onclick="startSW()">Start</button>
+                <button id="stopwatch-pause" onclick="pauseSW()">Pause</button>
+                <button id="stopwatch-reset" onclick="resetSW()">Reset</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

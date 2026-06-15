@@ -1,0 +1,129 @@
+body{
+    font-family: Arial, sans-serif;
+    background-image: radial-gradient(circle at center, rgb(217, 217, 217) 0%, rgba(178, 255, 236, 0.536) 100%);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#weatherForm{
+    margin: 20px;
+}
+
+#cityInput{
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid hsla(0, 0%, 20%, 0.3);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+}
+
+button[type="submit"]{
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+    background-color: hsl(122, 39%, 50%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover{
+    background-color: hsl(122, 39%, 40%);
+}
+
+#card {
+    background: linear-gradient(180deg, hsl(210, 100%, 75%) 0%, hsl(47, 100%, 68%) 100%);
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.15);
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#cityDisplay {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: hsl(0, 0%, 20%);
+    margin: 0;
+}
+
+#tempDisplay {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: hsl(0, 0%, 20%);
+    margin: 0;
+}
+
+#humidityDisplay {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: hsl(0, 0%, 20%);
+}
+
+#descDisplay {
+    font-size: 1.5rem;
+    font-style: italic;
+    font-weight: bold;
+    color: hsl(0, 0%, 20%);
+    margin: 0;
+    text-transform: capitalize;
+}
+
+#weatherEmoji {
+    font-size: 8rem;
+    margin: 0;
+}
+
+#errorDisplay {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: hsl(0, 0%, 20%);
+}
+
+#card.deep-freeze { background: linear-gradient(180deg, #1a2a6c 0%, #2753a7 100%); }
+
+#card.polar { background: linear-gradient(180deg, #3a7bd5 0%, #3a6073 100%); }
+
+#card.freezing { background: linear-gradient(180deg, #e6e9f0 0%, #a1c4fd 100%); }
+
+#card.chilly { background: linear-gradient(180deg, #d4fc79 0%, #96e6a1 100%); }
+
+#card.cool { background: linear-gradient(180deg, #b7e4c7 0%, #2d6a4f 100%); }
+
+#card.mild { background: linear-gradient(180deg, #a8ff78 0%, #78ffd6 100%); }
+
+#card.warm { background: linear-gradient(180deg, #f6d365 0%, #fda085 100%); }
+
+#card.hot { background: linear-gradient(180deg, #f9d423 0%, #ff4e50 100%); }
+
+#card.very-hot { background: linear-gradient(180deg, #f857a6 0%, #ff5858 100%); }
+
+#card.scorching { background: linear-gradient(180deg, #ff0000 0%, #430000 100%); }
+
+.home-nav-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 6px 12px;
+  font-size: 1.5rem;
+  font-family: sans-serif;
+  text-decoration: none;
+  color: #e2e8f0;
+  background: #0c1729a0;
+  border: none;
+  border-radius: 200px;
+  transition: opacity 0.2s ease;
+  z-index: 9999;
+}
+
+.home-nav-btn:hover {
+  opacity: 0.85;
+}
